@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-sidebar: #33302E;
+  --color-sidebar-hover: #45413E;
+  --color-accent-blue: #3B82F6;
+  --color-accent-green: #10B981;
+  --color-accent-orange: #F59E0B;
+  --color-accent-yellow: #EAB308;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-[#F8F9FA] text-[#1A1A1A];
+  }
+}
+
+.sidebar-item-active {
+  @apply bg-white text-sidebar font-medium rounded-lg;
+}
+
+.card-shadow {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
